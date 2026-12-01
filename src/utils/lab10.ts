@@ -26,7 +26,6 @@ const inCircumcircle = (a: Point, b: Point, c: Point, d: Point): boolean => {
     return det < 0; // Если det < 0, то точка d внутри окружности, если det > 0, то снаружи
 };
 
-/** Строит триангуляцию Делоне методом Бойера-Ватсона. */
 export function buildDelaunayTriangulation(points: Point[]): Point[][] {
     const n = points.length;
     if (n < 3) return [];
