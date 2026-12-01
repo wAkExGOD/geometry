@@ -172,6 +172,36 @@ h1 {
     background: #17324d;
 }
 
+.lab10-page .control-group {
+    display: grid;
+    gap: 8px;
+}
+
+.lab10-page input[type="range"] {
+    width: 100%;
+    accent-color: #17324d;
+}
+
+.lab10-page .coordinates {
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+.lab10-page .control-group {
+    display: grid;
+    gap: 8px;
+}
+
+.lab10-page input[type="range"] {
+    width: 100%;
+    accent-color: #17324d;
+}
+
+.lab10-page .coordinates {
+    max-height: 260px;
+    overflow-y: auto;
+}
+
 @media (max-width: 760px) {
     .lab-page {
         grid-template-columns: 1fr;
