@@ -6,14 +6,15 @@
 // import Lab3 from "./components/Lab3";
 // import Lab4 from "./components/Lab4";
 // import Lab5 from "./components/Lab5";
-import Lab10 from "./components/Lab10";
+import Lab9 from './components/Lab9';
+import Lab10 from './components/Lab10';
 
 function App() {
-    return (
-        <>
-            <Lab10 />
-        </>
-    );
+   return (
+      <>
+         <Lab9 />
+      </>
+   );
 }
 
 export default App;

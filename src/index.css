@@ -202,6 +202,30 @@ h1 {
     overflow-y: auto;
 }
 
+.lab9-page .control-group {
+    display: grid;
+    gap: 8px;
+}
+
+.lab9-page input[type="range"] {
+    width: 100%;
+    accent-color: #17324d;
+}
+
+.lab9-page .button-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.lab9-page .button-group .new-case-button {
+    margin-top: 0;
+}
+
+.lab9-page .result-box small {
+    color: #6b7f8a;
+}
+
 @media (max-width: 760px) {
     .lab-page {
         grid-template-columns: 1fr;
